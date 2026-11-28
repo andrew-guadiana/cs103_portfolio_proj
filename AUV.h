@@ -29,6 +29,7 @@ public:
     void setVelocity(double vx, double vy) {
         velocity = {vx, vy};
     }
+    
 };
 
 #endif
