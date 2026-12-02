@@ -13,9 +13,7 @@ public:
         position = {0.0, 0.0};
         velocity = {1.0, 0.5};
     }
-    void step() {
-        const double dt = 1.0;
-
+    void step(double dt) {
         for (int axis = 0; axis < 2; axis++) {
             position[axis] += velocity[axis] * dt;
         }
