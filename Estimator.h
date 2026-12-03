@@ -3,7 +3,11 @@
 
 #include <array>
 
-struct Measurements;
+struct Measurements {
+    std::array<double, 2> velocity;  // noisy velocity, m/s
+    std::array<double, 2> position1; // noisy position reading 1, m
+    std::array<double, 2> position2; // noisy position reading 2, m
+};
 
 class Estimator {
 public:
